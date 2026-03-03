@@ -104,7 +104,7 @@
   display: flex;
   gap: 30px;
   width: max-content;
-  animation: slideLeft 22s linear infinite;
+  animation: slideLeft 42s linear infinite;
 }
 
 /* CARD WIDTH */
